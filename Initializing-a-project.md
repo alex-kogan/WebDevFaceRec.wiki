@@ -6,7 +6,11 @@
 
 ## Packages to install
 **How to install:** `~/npm install <add parameters here> <add package name here>`
-* Tachyons - [A CSS Toolkit](https://tachyons.io/). BDP - Import this into the index.js file
+* tachyons - [A CSS Toolkit](https://tachyons.io/). BDP - Import this into the index.js file
+* redux-react
+* redux
+* redux-logger
+* redux-thunk
 
 ## Create a react app
 * **~/create-react-app _name-of-your-project_** This should be done in the parent folder where you wish to have your project folder
