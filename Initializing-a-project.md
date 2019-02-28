@@ -5,8 +5,8 @@
 * Run via Node.js cmd or regular cmd (please note that to run a server you would need the Node.js cmd)
 
 ## Packages to install
-**How to install: _~/npm install -g create-react-app_**
-* Tachyons - [A CSS Toolkit](https://tachyons.io/)
+**How to install:** `~/npm install <add parameters here> <add package name here>`
+* Tachyons - [A CSS Toolkit](https://tachyons.io/). BDP - Import this into the index.js file
 
 ## Create a react app
 * **~/create-react-app _name-of-your-project_** This should be done in the parent folder where you wish to have your project folder
