@@ -6,7 +6,7 @@
 
 ## Packages to install
 **How to install: _~/npm install -g create-react-app_**
-* _to add later important packages to install_
+* Tachyons - [A CSS Toolkit](https://tachyons.io/)
 
 ## Create a react app
 * **~/create-react-app _name-of-your-project_** This should be done in the parent folder where you wish to have your project folder
