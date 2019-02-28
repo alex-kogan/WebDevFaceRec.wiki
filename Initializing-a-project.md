@@ -12,3 +12,7 @@
 * **~/create-react-app _name-of-your-project_** This should be done in the parent folder where you wish to have your project folder
 * **Make chrome the default browser** - create a file named **.env.loacl**, place it in the root folder
   * in the file add: _BROWSER=chrome_
+* Clear the non-essentials:
+  * Delete logo.svg
+  * Delete `import logo from './logo.svg';`
+  * Delete everything inside `<div calssName='App"> `
