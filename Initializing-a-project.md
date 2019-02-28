@@ -2,3 +2,13 @@
 
 ## Installing Node.js 
 * Visit [Node.js](https://nodejs.org/en/) download page and get latest version
+* Run via Node.js cmd or regular cmd (please note that to run a server you would need the Node.js cmd)
+
+## Packages to install
+**How to install: _~/npm install -g create-react-app_**
+* _to add later important packages to install_
+
+## Create a react app
+* **~/create-react-app _name-of-your-project_** This should be done in the parent folder where you wish to have your project folder
+* **Make chrome the default browser** - create a file named **.env.loacl**, place it in the root folder
+  * in the file add: _BROWSER=chrome_
