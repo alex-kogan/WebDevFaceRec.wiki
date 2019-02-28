@@ -9,3 +9,20 @@
 * Export at the end of a component so it can be imported where needed
 * When importing actual file name should be mentioned
   * `'./'` means current folder
+
+
+## Redux
+* `this.props` holds both the state and the dispatchers of the App
+* The action can receive an input based on the event triggered, it passes the type of action and the "payload" to the reducer
+* The reducer updates the state based on the action preformed
+* The dispatcher assigns the actions to the relevant state triggers in the app (via props)
+* Thunk detects when we try to dispatch a function and then passes to that function the dispatcher, one could also use the getState function if access to other states is required 
+* The ImageLinkForm component receives the function to run on change of its `<input>` tag
+  * `const ImageLinkForm = (`**{inputChange}**`) => {
+      return (
+        <div>
+          <input className='f4 pa2 w-70 center' type='text' `**onChange={inputChange}**`/>
+          <button className='f4 w-30 grow link ph3 pv2 dib white bg-light-purple'>Detect</button>
+        </div>
+      );
+    }`
