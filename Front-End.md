@@ -5,7 +5,7 @@
   * In the HTML block, wrapping code in `{ }` will result in interpreting it as **Java Script**
 * This means that components should return HTML code in the same manner
 * Components with no state _can_ be created as pure functions
-  * States are needed when a component interacts with other elements i.e. changes something in the page **(to be verified)**
+  * States are needed when a component is update-able or receives information externally  
 * Export at the end of a component so it can be imported where needed
 * When importing actual file name should be mentioned
   * `'./'` means current folder
