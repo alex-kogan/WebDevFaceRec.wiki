@@ -26,3 +26,4 @@
         </div>
       );
     }`
+* When passing a "simple" function that has a parameter to a component, in the component once must access it via `{() => function(parameter)}`
