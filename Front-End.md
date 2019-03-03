@@ -27,3 +27,4 @@
       );
     }`
 * When passing a "simple" function that has a parameter to a component, in the component once must access it via `{() => function(parameter)}`
+* Container/ Component conventions can be found [here](https://redux.js.org/basics/usage-with-react) and coude example from Redux [here](https://github.com/reduxjs/redux/tree/master/examples/todos) 
