@@ -1,4 +1,5 @@
 # Front End
+* there is code redundancy here in particular in the link navigation, TBD if to be corrected (3/3/2019)
 
 ## Notes
 * A react app is build on JS and returns an **HTML** block of code
