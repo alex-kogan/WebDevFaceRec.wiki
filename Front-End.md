@@ -17,7 +17,8 @@
 * The action can receive an input based on the event triggered, it passes the type of action and the "payload" to the reducer
 * The reducer updates the state based on the action preformed
 * The dispatcher runs the actions triggered by different parts (tags) in the app (functions passed via props).
-* Thunk detects when we try to dispatch a function and then passes to that function the dispatcher, one could also use the getState function if access to other states is required 
+* Thunk detects when we try to dispatch a function and then passes to that function the dispatcher, one could also use the getState function if access to other states is required
+* Both state and dispatcher are handled in the store. Containers have access to the store whereas components are simpler mostly visuals parts. Some are hybrid e.g. when they have an internal “state”
 * The ImageLinkForm component receives the function to run on change of its `<input>` tag
   * `const ImageLinkForm = (`**{inputChange}**`) => {
       return (
