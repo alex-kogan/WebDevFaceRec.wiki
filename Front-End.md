@@ -16,7 +16,7 @@
 * `this.props` holds both the state and the dispatchers of the App
 * The action can receive an input based on the event triggered, it passes the type of action and the "payload" to the reducer
 * The reducer updates the state based on the action preformed
-* The dispatcher assigns the actions to the relevant state triggers in the app (via props)
+* The dispatcher runs the actions triggered by different parts (tags) in the app (functions passed via props).
 * Thunk detects when we try to dispatch a function and then passes to that function the dispatcher, one could also use the getState function if access to other states is required 
 * The ImageLinkForm component receives the function to run on change of its `<input>` tag
   * `const ImageLinkForm = (`**{inputChange}**`) => {
