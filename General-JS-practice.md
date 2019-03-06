@@ -5,4 +5,4 @@
 ## Functions
 
 ## Promises
-* **Then statements must return a value except for the last **then statement before the catch
+* **Then statements must return a value except for the last** then statement before the catch
